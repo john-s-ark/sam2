@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SBI Bank</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background-image:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+            background-size:cover;
+            background-position:center;
+            background-attachment:fixed;
+        }
+
+        /* DARK OVERLAY */
+
+        body::before{
+            content:"";
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background:rgba(0,0,0,0.4);
+            z-index:-1;
+        }
+
+        /* HEADER */
+
+        header{
+            background:rgba(0,0,139,0.7);
+            text-align:center;
+            padding:5px;
+            backdrop-filter:blur(3px);
+        }
+
+        .logo{
+            width:40px;
+            height:40px;
+            border-radius:50%;
+        }
+
+        h1{
+            color:white;
+            font-size:22px;
+            margin-top:5px;
+        }
+
+        .movetext{
+            background:yellow;
+            padding:3px;
+            font-size:13px;
+            animation:blink 1s infinite alternate;
+        }
+
+        @keyframes blink{
+
+            from{
+                color:black;
+            }
+
+            to{
+                color:red;
+            }
+        }
+
+        /* NAVIGATION */
+
+        .niv{
+            background:rgba(0,0,0,0.7);
+            padding:8px;
+            margin-top:5px;
+        }
+
+        .niv a{
+            text-decoration:none;
+            color:white;
+            margin:15px;
+            font-size:14px;
+        }
+
+        .niv a:hover{
+            color:black;
+            background-color: aqua;
+        }
+
+        /* MAIN SECTION */
+
+        .main{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            min-height:75vh;
+            padding:20px;
+        }
+
+        /* ADS */
+
+        .sidead{
+            width:25%;
+            height:500px;
+            position:relative;
+            overflow:hidden;
+
+            border-radius:10px;
+            box-shadow:0px 0px 15px black;
+        }
+
+        .sidead img{
+            width:100%;
+            height:100%;
+            position:absolute;
+            object-fit:cover;
+            opacity:0;
+            animation:slideShow 8s infinite;
+        }
+
+        .sidead img:nth-child(1){
+            animation-delay:0s;
+        }
+
+        .sidead img:nth-child(2){
+            animation-delay:4s;
+        }
+
+        @keyframes slideShow{
+
+            0%{
+                opacity:0;
+            }
+
+            10%{
+                opacity:1;
+            }
+
+            40%{
+                opacity:1;
+            }
+
+            50%{
+                opacity:0;
+            }
+
+            100%{
+                opacity:0;
+            }
+        }
+
+        /* LOGIN BOX */
+
+        .log{
+            width:40%;
+            background:rgba(255,255,255,0.75);
+            padding:30px;
+            border-radius:10px;
+            text-align:center;
+            box-shadow:0px 0px 20px black;
+            backdrop-filter:blur(5px);
+        }
+
+        .log h3{
+            margin-bottom:20px;
+            color:black;
+        }
+
+        .log input{
+            width:90%;
+            padding:12px;
+            margin:10px;
+            border:none;
+            border-radius:5px;
+        }
+
+        /* BUTTONS */
+
+        .btns{
+            margin-top:20px;
+        }
+
+        .btns a{
+            text-decoration:none;
+        }
+
+        .btns button{
+            padding:10px 25px;
+            margin:15px;
+            border:none;
+            background:darkblue;
+            color:white;
+            border-radius:30px;
+            cursor:pointer;
+            font-size:15px;
+        }
+
+        .btns button:hover{
+            background:black;
+            color:yellow;
+        }
+
+        /* FOOTER */
+
+        footer{
+            background:rgba(0,0,0,0.7);
+            color:white;
+            text-align:center;
+            padding:15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+
+    <a href="https://onlinesbi.sbi.bank.in/">
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHa9yMiBPWjdnTEWoS6VnestotWhOZm75NOw&s"
+        class="logo">
+
+    </a>
+
+    <h1>SBI</h1><br>
+
+    <p class="movetext">
+        India's largest bank | Safest | Access at any time
+    </p>
+
+    <div class="niv">
+
+        <a href="https://onlinesbi.sbi.bank.in/">Home</a>
+        <a href="bpage.html">Loans</a>
+        <a href="bpage.html">Cards</a>
+        <a href="bpage.html">Support</a>
+
+    </div>
+
+</header>
+
+<div class="main">
+
+    <!-- LEFT SIDE AD -->
+
+    <div class="sidead">
+
+        <img src="https://newspaperads.ads2publish.com/wp-content/uploads/2023/06/sbi-freedom-from-multiple-cards-one-nation-one-card-ad-times-of-india-mumbai-30-06-2023-250x388.jpg">
+
+        <img src="https://newspaperads.ads2publish.com/wp-content/uploads/2020/11/sbi-ghar-ko-jagmagaye-khushiyon-se-diwali-ko-happy-banaye-sbi-se-khushiyon-ka-swagat-ad-toi-hyderabad-14-11-2020-250x417.jpg">
+
+    </div>
+
+    <!-- LOGIN BOX -->
+
+    <div class="log">
+   
+        <h3>
+            Welcome to SBI. Please log in or create a new account.
+        </h3>
+
+        <form>
+
+            <input type="text" placeholder="Enter Username">
+
+            <input type="password" placeholder="Enter Password">
+
+            <div class="btns">
+
+                <a href="bpage.html">
+
+                    <button type="button">
+                        Login
+                    </button>
+
+                </a>
+
+                <a href="bpage.html">
+
+                    <button type="button">
+                        Sign In
+                    </button>
+
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- RIGHT SIDE AD -->
+
+    <div class="sidead">
+
+        <img src="https://newspaperads.ads2publish.com/wp-content/uploads/2019/07/sbi-banks-we-bank-on-innovation-ad-delhi-times-02-07-2019.png" alt="SBI bank advertisement banner with headline we bank on innovation on a bright blue background">
+
+        <img src="https://newspaperads.ads2publish.com/wp-content/uploads/2019/04/yono-sbi-india-go-cardless-with-yono-cash-ad-times-of-india-delhi-17-03-2019.png" alt="Yono SBI cash promotion showing a hand holding a smartphone and text India go cardless with Yono cash for the first time ever ab cash nikaalna hua safe and cardless dono">
+
+    </div>
+
+</div>
+
+<footer>
+
+    © 2026 SBI Bank | Secure Banking Services
+
+</footer>
+
+</body>
+</html>
